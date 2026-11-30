@@ -1,0 +1,29 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Node dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+
+# Temporary files
+*.log
+.DS_Store
+
+# Local databases
+database.db
+history.db
+instance/*.db
+
+# Unnecessary empty file
+cd
+
+python-dotenv

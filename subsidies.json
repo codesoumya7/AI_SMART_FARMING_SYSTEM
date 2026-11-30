@@ -1,0 +1,50 @@
+[
+  {
+    "name": "PM Kisan Samman Nidhi",
+    "status": "Active",
+    "desc": "Income support of ₹6000 per year to farmer families.",
+    "link": "https://pmkisan.gov.in"
+  },
+  {
+    "name": "Pradhan Mantri Fasal Bima Yojana",
+    "status": "Active",
+    "desc": "Crop insurance scheme protecting farmers from losses.",
+    "link": "https://pmfby.gov.in"
+  },
+  {
+    "name": "Soil Health Card Scheme",
+    "status": "Active",
+    "desc": "Provides soil nutrient information and fertilizer guidance.",
+    "link": "https://soilhealth.dac.gov.in"
+  },
+  {
+    "name": "National Mission on Sustainable Agriculture",
+    "status": "Ongoing",
+    "desc": "Promotes climate-resilient farming practices.",
+    "link": "https://nmsa.dac.gov.in"
+  },
+  {
+    "name": "Paramparagat Krishi Vikas Yojana",
+    "status": "Active",
+    "desc": "Supports organic farming clusters.",
+    "link": "https://pgsindia-ncof.gov.in"
+  },
+  {
+    "name": "PM Krishi Sinchai Yojana",
+    "status": "Active",
+    "desc": "Improves irrigation efficiency and water use.",
+    "link": "https://pmksy.gov.in"
+  },
+  {
+    "name": "Sub-Mission on Agricultural Mechanization",
+    "status": "Active",
+    "desc": "Provides subsidy for farm machinery.",
+    "link": "https://agrimachinery.nic.in"
+  },
+  {
+    "name": "National Food Security Mission",
+    "status": "Active",
+    "desc": "Improves production of rice, wheat, and pulses.",
+    "link": "https://nfsm.gov.in"
+  }
+]
